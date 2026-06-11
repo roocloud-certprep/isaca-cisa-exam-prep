@@ -1,0 +1,53 @@
+# ============================================================
+#  ISACA CISA Certification Prep — Jekyll / GitHub Pages config
+# ============================================================
+# url = the Pages host; baseurl = "/<repo-name>".
+
+title: "ISACA CISA Exam Prep"
+tagline: "Certified Information Systems Auditor (CISA) Certification Study Guide"
+description: >-
+  Free study notes and video lessons for the ISACA Certified Information Systems
+  Auditor (CISA) certification. 70 episodes covering the IS Audit Process,
+  Governance & Management of IT, Acquisition & Development, Operations &
+  Resilience, and Protection of Information Assets — by RooCloud.
+author: "RooCloud"
+lang: en_US
+
+# --- Repository: roocloud-certprep/isaca-cisa-exam-prep ---
+url: "https://roocloud-certprep.github.io"
+baseurl: "/isaca-cisa-exam-prep"
+
+# Social / branding
+youtube: "https://youtube.com/@roocloud"
+website: "https://roocloud.com"
+logo: "/assets/logo.png"
+twitter_card_type: summary_large_image
+
+# Build settings
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+# GitHub Pages safe plugins
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Exclude source/working files from the build
+exclude:
+  - README-build-notes.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - "*.veg"
+  - "*.srt"
+  - "*.mp4"
+
+# Default front-matter applied to every page
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
