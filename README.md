@@ -116,6 +116,7 @@ The written notes and video lessons in this guide are designed to be used **alon
 * [Episode 68: Security Monitoring Logs, Tools & Techniques](./domain-5-protection-of-information-assets/ep68-security-monitoring-logs-tools-techniques.html)
 * [Episode 69: Security Incident Response Management](./domain-5-protection-of-information-assets/ep69-security-incident-response-management.html)
 * [Episode 70: Evidence Collection & Forensics](./domain-5-protection-of-information-assets/ep70-evidence-collection-forensics.html)
+
 ---
 
 *This study guide is produced by [RooCloud](https://roocloud.com). Watch the full series on [YouTube](https://youtube.com/@roocloud), browse all courses at [RooCloud @ GitHub](https://roocloud-certprep.github.io/), and practice with chapter-wise MCQs and full-length mock exams at [RooCloud.com](https://roocloud.com).*
