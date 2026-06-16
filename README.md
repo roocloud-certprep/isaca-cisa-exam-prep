@@ -119,4 +119,4 @@ The written notes and video lessons in this guide are designed to be used **alon
 
 ---
 
-*This study guide is produced by [RooCloud](https://roocloud.com). Watch the full series on [YouTube](https://youtube.com/@roocloud), browse all courses at [RooCloud @ GitHub](https://roocloud-certprep.github.io/), and practice with chapter-wise MCQs and full-length mock exams at [RooCloud.com](https://roocloud.com).*
+This study guide is produced by [RooCloud](https://roocloud.com). Watch the full series on [YouTube](https://youtube.com/@roocloud), browse all courses at [RooCloud @ GitHub](https://roocloud-certprep.github.io/), and practice with chapter-wise MCQs and full-length mock exams at [RooCloud.com](https://roocloud.com).
